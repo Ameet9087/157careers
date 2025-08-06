@@ -145,7 +145,7 @@ flex-wrap: wrap;
   }
 }
 
-/* Additional styles for larger screens if needed */
+
 @media (min-width: 1200px) {
   .productDetails {
     padding: 40px; /* Adjust padding for larger screens */

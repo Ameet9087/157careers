@@ -1,4 +1,4 @@
-/* Chatbot button */
+
 .chatbot-button {
   position: fixed;
   bottom: 20px;
@@ -19,10 +19,10 @@
   height: 40px;
 }
 
-/* Chatbot popup */
+
 .chatbot-popup {
   position: fixed;
-  bottom: 100px; /* Adjust as needed */
+  bottom: 100px; 
   right: 20px;
   width: 300px;
   border: 1px solid #ccc;
@@ -38,7 +38,7 @@
   display: block;
 }
 
-/* Chatbot header */
+
 .chatbot-header {
   background-color:  #C40B0B;
   color: white;

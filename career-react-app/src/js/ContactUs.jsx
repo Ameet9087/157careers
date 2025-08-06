@@ -29,6 +29,7 @@ function ContactUs() {
           <input type="text" className="input" placeholder="your name" />
           <input type="text" className="input" placeholder="your email" />
           <input type="text" className="input" placeholder="your Subject" />
+          
           <textarea
             className="input"
             cols="30"

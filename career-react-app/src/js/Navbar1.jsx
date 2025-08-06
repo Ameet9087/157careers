@@ -141,6 +141,7 @@ import { NavLink, Link } from "react-router-dom";
 import { Typewriter } from "react-simple-typewriter";
 import logo from "../Images/logo.png";
 
+
 const Navbar1 = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);

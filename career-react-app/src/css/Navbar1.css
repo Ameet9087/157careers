@@ -368,3 +368,15 @@ keyframes animation {
     transition: top .3s;
   }
 }
+.nav__burger, .nav__close {
+    position: absolute;
+    width: max-content;
+    height: max-content;
+    inset: 0;
+    margin-left: 615px;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: opacity .1s, transform .4s;
+    margin-top: -51px;
+}
+

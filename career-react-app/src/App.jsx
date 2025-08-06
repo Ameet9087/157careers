@@ -95,7 +95,7 @@ import Navbar1 from './js/Navbar1';
 import GoToTop from './js/GoToTop';
 import ChatBot from './js/ChatBot';
 import ItSecurity from './js/ItSecurity';
-import DataRecovery from './js/DataRecovery';
+import DataRecovery from './js/dataRecovery';
 import SearchBar from './js/SearchBar';
 import 'aos/dist/aos.css';
 

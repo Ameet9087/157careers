@@ -5,7 +5,6 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 //import { Link } from "react-router-dom";
 import ats from "../Images/ats.jpg";
-import hrms from "../Images/hrms.jpg";
 import box from "../Images/box.jpg"
 
 export const ProductDetails = () => {
